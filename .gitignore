@@ -1,0 +1,9 @@
+.DS_Store
+*/.DS_Store
+*.bkp
+*psql_history*
+*SQL_History*
+
+# Large public CFPB source datasets
+02_Data/Raw/*.csv
+02_Data/Processed/JPMorgan_Complaints_Consolidated_Deduplicated.csv

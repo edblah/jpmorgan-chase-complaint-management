@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ptA0NKTBaejDrRnNI9CM">
+    <mxGraphModel dx="1402" dy="1474" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-4" edge="1" parent="1" source="7wadcSkWOK7gTkP6ieBj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="7wadcSkWOK7gTkP6ieBj-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=light-dark(#1B1F24,#FFFFFF);strokeWidth=1;" value="&lt;div style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;p&gt;&lt;strong&gt;1. Consumer submits complaint&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Consumer provides product, issue, company, and complaint details.&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="410" x="230" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-6" edge="1" parent="1" source="7wadcSkWOK7gTkP6ieBj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="7wadcSkWOK7gTkP6ieBj-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=light-dark(#1B1F24,#FFFFFF);strokeWidth=1;" value="&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;strong&gt;2. CFPB receives complaint&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;Complaint enters the CFPB complaint system.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="410" x="230" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-8" edge="1" parent="1" source="7wadcSkWOK7gTkP6ieBj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="7wadcSkWOK7gTkP6ieBj-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=light-dark(#1B1F24,#FFFFFF);strokeWidth=1;" value="&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;strong&gt;3. CFPB routes complaint to company&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;Complaint is transmitted to the identified company for response.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="410" x="230" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-17" edge="1" parent="1" source="7wadcSkWOK7gTkP6ieBj-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="7wadcSkWOK7gTkP6ieBj-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=light-dark(#1B1F24,#FFFFFF);strokeWidth=1;" value="&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;strong&gt;4. Company reviews and responds&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;Company provides a response through the CFPB process.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="410" x="230" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-11" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=light-dark(#000000,#FFFFFF);darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=17;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;" value="&lt;span style=&quot;font-size: medium; text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;Consumer-provided information may be incomplete or inconsistently classified.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="190" x="450" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-12" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=light-dark(#000000,#FFFFFF);darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=19;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;" value="&lt;span style=&quot;font-size: medium; text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;Public data does not reveal the company&#39;s internal assignment or routing process.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="190" x="450" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-13" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=light-dark(#000000,#FFFFFF);darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=16;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;" value="&lt;span style=&quot;font-size: medium; text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;Internal investigation steps, employee responsibilities, and case handling times are not available in the dataset.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="190" x="450" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24,#FFFFFF);" value="&lt;span style=&quot;font-size: medium; text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;strong&gt;Process limitation:&lt;/strong&gt;&lt;/span&gt;&lt;span style=&quot;font-size: medium; text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;This map illustrates the publicly documented CFPB complaint submission, transmission, response, and publication process. It does not represent JPMorgan Chase&#39;s internal complaint management workflow.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="410" x="230" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24,#FFFFFF);" value="&lt;code style=&quot;font-size: medium; text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;Current-State Complaint Process — Public CFPB Workflow&lt;/code&gt;" vertex="1">
+          <mxGeometry height="30" width="410" x="230" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-21" edge="1" parent="1" source="7wadcSkWOK7gTkP6ieBj-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="7wadcSkWOK7gTkP6ieBj-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;strong&gt;5. CFPB publishes complaint&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;text-align: start; caret-color: rgb(255, 255, 255);&quot;&gt;Complaint information is published after the company responds and confirms a commercial relationship, or after 15 calendar days, whichever comes first.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="450" x="210" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="7wadcSkWOK7gTkP6ieBj-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeColor=#8BCB9F;strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=#E7F6EC;align=center;" value="&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;&lt;strong&gt;6. Consumer reviews company response&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;font-size: medium; caret-color: rgb(255, 255, 255);&quot;&gt;Consumer may review the company&#39;s response and provide feedback within 60 days.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="110" width="450" x="210" y="1010" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

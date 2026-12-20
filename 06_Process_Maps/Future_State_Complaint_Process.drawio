@@ -1,0 +1,124 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="Zi-2fttq1FDM5jRYOCxP">
+    <mxGraphModel dx="2844" dy="2289" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="33Va0hEtkoHsz2da92Gb-4" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-2" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;1. Complaint Intake and Registration&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Capture complaint details, product, issue, description, submission date, and supporting documents. Generate a unique case ID.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-01 · FR-02 · FR-03&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="600" x="125" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-6" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-3" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;div style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;p&gt;&lt;strong&gt;2. Information Validation&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Check required fields, record completeness, and supporting information.&lt;/p&gt;FR-03&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="600" x="125" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-29" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-51" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="607.5" y="980" />
+              <mxPoint x="935" y="980" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#FFF6E0, #211906);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;Decision 1: Is the information complete?&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="190" width="730" x="60" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-10" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-7" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;3. Complaint Classification&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Classify complaint by approved product and issue taxonomy; capture sub-issue where applicable and supported.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-04 · FR-05&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="625" x="112.5" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-12" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-9" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;4. Assignment and Routing&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Assign complaint according to product, issue, and approved routing rules.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-06&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="625" x="112.5" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-14" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-11" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;5. Investigation and Documentation&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Review complaint information, record investigation notes, maintain supporting documents, and update case status.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-07 · FR-08&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="625" x="112.5" y="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-38" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;labelBackgroundColor=default;" target="33Va0hEtkoHsz2da92Gb-15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="2180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-46" connectable="0" parent="33Va0hEtkoHsz2da92Gb-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E, #949ba5);labelPadding=0 4;fontSize=20;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.1942" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-13" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#FFF6E0, #211906);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;Decision 2: Does the case meet escalation criteria?&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Yes → Escalation process. No → Continue investigation and resolution.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="730" x="60" y="1950" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-18" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-15" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;6. Escalation Management (when required)&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Record escalation reason, date, and reviewer; route according to approved escalation criteria.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-09 · FR-10&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="600" x="-150" y="2320" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-20" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-17" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;7. Resolution and Customer Communication&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Record resolution decision and relevant customer communications.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-11 · FR-12&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="645" x="125" y="2610" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-22" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-19" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;8. Case Closure&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Close the case while retaining its records, documents, and activity history.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-13 · FR-17&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="645" x="125" y="2850" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeColor=light-dark(#8BCB9F, #255c37);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#E7F6EC, #142018);align=center;" value="&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;9. Reporting and Management Monitoring&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;Generate reports on complaint volumes, product and issue patterns, outstanding cases, timeliness, and escalations.&lt;/p&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;FR-14 · FR-15 · FR-16 · FR-18 · FR-19&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="645" x="125" y="3080" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24,#FFFFFF);" value="&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;strong&gt;Design limitation:&lt;/strong&gt;&lt;/span&gt;&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-size: medium;&quot;&gt;&lt;span class=&quot;Apple-converted-space&quot;&gt; &lt;/span&gt;This is a proposed complaint management workflow developed for an independent portfolio project using public CFPB complaint data and documented business requirements. Routing rules, escalation criteria, operational targets, and organizational responsibilities are conceptual and require stakeholder validation.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="570" x="150" y="3250" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-48" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1240" y="750" />
+              <mxPoint x="575" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-24" parent="1" style="shape=process;backgroundOutline=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24,#FFFFFF);fillColor=light-dark(#EEF4FF, #171c25);align=center;" value="&lt;span style=&quot;caret-color: rgb(255, 255, 255); font-family: -webkit-standard; font-size: medium;&quot;&gt;Request Missing Information&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="600" x="790" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-30" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-28" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=28;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Yes" vertex="1">
+          <mxGeometry height="100" width="130" x="360" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-44" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-17">
+          <mxGeometry relative="1" x="0.3553" as="geometry">
+            <mxPoint x="610" y="2260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-47" connectable="0" parent="33Va0hEtkoHsz2da92Gb-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=18;" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.0044" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-50" edge="1" parent="1" source="33Va0hEtkoHsz2da92Gb-49" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="33Va0hEtkoHsz2da92Gb-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33Va0hEtkoHsz2da92Gb-49" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=28;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="No" vertex="1">
+          <mxGeometry height="100" width="130" x="870" y="1050" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

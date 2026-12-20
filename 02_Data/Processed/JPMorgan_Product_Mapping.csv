@@ -1,0 +1,118 @@
+Product,Sub-product,Complaint Count,Standardized Product,Standardized Sub-product,Project Scope,Mapping Rationale,Review Required
+Bank account or service,(CD) Certificate of deposit,239,Other Banking Services,(CD) Certificate of deposit,Secondary,"Related banking service, but not specifically a checking or savings account.",No
+Bank account or service,Cashing a check without an account,77,Other Banking Services,Cashing a check without an account,Secondary,"Related banking service, but not specifically a checking or savings account.",No
+Bank account or service,Checking account,7114,Checking and Savings Accounts,Checking account,Primary,Identified checking or savings account.,No
+Bank account or service,Other bank product/service,1821,Other Banking Services,Other bank product/service,Secondary,"Related banking service, but not specifically a checking or savings account.",No
+Bank account or service,Savings account,560,Checking and Savings Accounts,Savings account,Primary,Identified checking or savings account.,No
+Checking or savings account,CD (Certificate of Deposit),492,Other Banking Services,CD (Certificate of Deposit),Secondary,"Related banking service, but not specifically a checking or savings account.",No
+Checking or savings account,Checking account,43523,Checking and Savings Accounts,Checking account,Primary,Identified checking or savings account.,No
+Checking or savings account,Other banking product or service,3799,Other Banking Services,Other banking product or service,Secondary,"Related banking service, but not specifically a checking or savings account.",No
+Checking or savings account,Savings account,2490,Checking and Savings Accounts,Savings account,Primary,Identified checking or savings account.,No
+Checking or savings account,,4,Checking and Savings Accounts,Unspecified banking product,Primary,"Original CFPB product identifies the account family, but the sub-product is missing.",No
+Consumer Loan,Installment loan,113,Other Consumer Loans,Installment loan,Secondary,Non-vehicle consumer lending product; retained as secondary context.,No
+Consumer Loan,Pawn loan,5,Other Consumer Loans,Pawn loan,Secondary,Non-vehicle consumer lending product; retained as secondary context.,No
+Consumer Loan,Personal line of credit,65,Other Consumer Loans,Personal line of credit,Secondary,Non-vehicle consumer lending product; retained as secondary context.,No
+Consumer Loan,Title loan,6,Other Consumer Loans,Title loan,Secondary,Non-vehicle consumer lending product; retained as secondary context.,No
+Consumer Loan,Vehicle lease,90,Auto Loans and Leases,Vehicle lease,Primary,Vehicle-specific sub-product identifies an auto loan or lease.,No
+Consumer Loan,Vehicle loan,750,Auto Loans and Leases,Vehicle loan,Primary,Vehicle-specific sub-product identifies an auto loan or lease.,No
+Credit card,General-purpose credit card or charge card,20210,Credit Cards,General-purpose credit card or charge card,Primary,CFPB product identifies a credit card.,No
+Credit card,Store credit card,208,Credit Cards,Store credit card,Primary,CFPB product identifies a credit card.,No
+Credit card,,10367,Credit Cards,Unspecified credit card product,Primary,Original CFPB product identifies a credit card; sub-product is missing.,No
+Credit card or prepaid card,General-purpose credit card or charge card,17930,Credit Cards,General-purpose credit card or charge card,Primary,"Sub-product identifies a credit card, including store credit cards.",No
+Credit card or prepaid card,General-purpose prepaid card,112,Prepaid Cards,General-purpose prepaid card,Secondary,Sub-product identifies a prepaid or stored-value card.,No
+Credit card or prepaid card,Gift card,24,Prepaid Cards,Gift card,Secondary,Sub-product identifies a prepaid or stored-value card.,No
+Credit card or prepaid card,Government benefit card,42,Prepaid Cards,Government benefit card,Secondary,Sub-product identifies a prepaid or stored-value card.,No
+Credit card or prepaid card,Payroll card,10,Prepaid Cards,Payroll card,Secondary,Sub-product identifies a prepaid or stored-value card.,No
+Credit card or prepaid card,Store credit card,238,Credit Cards,Store credit card,Primary,"Sub-product identifies a credit card, including store credit cards.",No
+Credit card or prepaid card,Student prepaid card,1,Prepaid Cards,Student prepaid card,Secondary,Sub-product identifies a prepaid or stored-value card.,No
+Credit reporting,,192,Credit Reporting and Credit Repair,Unspecified credit reporting product,Secondary,"Original product identifies credit reporting, but the sub-product is missing.",No
+Credit reporting or other personal consumer reports,Credit reporting,13859,Credit Reporting and Credit Repair,Credit reporting,Secondary,Complaint concerns credit reporting or a related credit repair service.,No
+Credit reporting or other personal consumer reports,Other personal consumer report,243,Credit Reporting and Credit Repair,Other personal consumer report,Secondary,Complaint concerns credit reporting or a related credit repair service.,No
+"Credit reporting, credit repair services, or other personal consumer reports",Credit repair services,52,Credit Reporting and Credit Repair,Credit repair services,Secondary,Complaint concerns credit reporting or a related credit repair service.,No
+"Credit reporting, credit repair services, or other personal consumer reports",Credit reporting,8776,Credit Reporting and Credit Repair,Credit reporting,Secondary,Complaint concerns credit reporting or a related credit repair service.,No
+"Credit reporting, credit repair services, or other personal consumer reports",Other personal consumer report,213,Credit Reporting and Credit Repair,Other personal consumer report,Secondary,Complaint concerns credit reporting or a related credit repair service.,No
+Debt collection,Auto,43,Debt Collection,Auto,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Auto debt,289,Debt Collection,Auto debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Credit card,1010,Debt Collection,Credit card,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Credit card debt,3093,Debt Collection,Credit card debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Federal student loan,7,Debt Collection,Federal student loan,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Federal student loan debt,8,Debt Collection,Federal student loan debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,I do not know,3286,Debt Collection,Underlying debt type unknown,Secondary,Complaint concerns debt collection; underlying debt type was not identified.,No
+Debt collection,Medical,10,Debt Collection,Medical,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Medical debt,5,Debt Collection,Medical debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Mortgage,272,Debt Collection,Mortgage,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Mortgage debt,201,Debt Collection,Mortgage debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Non-federal student loan,27,Debt Collection,Non-federal student loan,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,"Other (i.e. phone, health club, etc.)",218,Debt Collection,"Other (i.e. phone, health club, etc.)",Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Other debt,337,Debt Collection,Other debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Payday loan,7,Debt Collection,Payday loan,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Payday loan debt,15,Debt Collection,Payday loan debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Private student loan debt,23,Debt Collection,Private student loan debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Rental debt,4,Debt Collection,Rental debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt collection,Telecommunications debt,8,Debt Collection,Telecommunications debt,Secondary,Complaint concerns debt collection; underlying debt type is retained separately.,No
+Debt or credit management,Credit repair services,28,Debt and Credit Management Services,Credit repair services,Secondary,"Complaint concerns a debt management, debt settlement, credit repair, or related service.",No
+Debt or credit management,Debt settlement,66,Debt and Credit Management Services,Debt settlement,Secondary,"Complaint concerns a debt management, debt settlement, credit repair, or related service.",No
+Debt or credit management,Mortgage modification or foreclosure avoidance,5,Debt and Credit Management Services,Mortgage modification or foreclosure avoidance,Secondary,"Complaint concerns a debt management, debt settlement, credit repair, or related service.",No
+Debt or credit management,Student loan debt relief,3,Debt and Credit Management Services,Student loan debt relief,Secondary,"Complaint concerns a debt management, debt settlement, credit repair, or related service.",No
+"Money transfer, virtual currency, or money service",Check cashing service,296,Other Money Services,Check cashing service,Secondary,"Related financial service, but not classified as a core money transfer or payment service.",No
+"Money transfer, virtual currency, or money service",Debt settlement,21,Other Money Services,Debt settlement,Secondary,"Related financial service, but not classified as a core money transfer or payment service.",No
+"Money transfer, virtual currency, or money service",Domestic (US) money transfer,4570,Money Transfers and Payment Services,Domestic (US) money transfer,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+"Money transfer, virtual currency, or money service",Foreign currency exchange,93,Other Money Services,Foreign currency exchange,Secondary,"Related financial service, but not classified as a core money transfer or payment service.",No
+"Money transfer, virtual currency, or money service",International money transfer,1421,Money Transfers and Payment Services,International money transfer,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+"Money transfer, virtual currency, or money service",Mobile or digital wallet,2149,Money Transfers and Payment Services,Mobile or digital wallet,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+"Money transfer, virtual currency, or money service",Money order,58,Money Transfers and Payment Services,Money order,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+"Money transfer, virtual currency, or money service","Money order, traveler's check or cashier's check",350,Money Transfers and Payment Services,"Money order, traveler's check or cashier's check",Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+"Money transfer, virtual currency, or money service",Refund anticipation check,54,Other Money Services,Refund anticipation check,Secondary,"Related financial service, but not classified as a core money transfer or payment service.",No
+"Money transfer, virtual currency, or money service",Traveler's check or cashier's check,148,Money Transfers and Payment Services,Traveler's check or cashier's check,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+"Money transfer, virtual currency, or money service",Virtual currency,494,Other Money Services,Virtual currency,Secondary,"Related financial service, but not classified as a core money transfer or payment service.",No
+Money transfers,Domestic (US) money transfer,115,Money Transfers and Payment Services,Domestic (US) money transfer,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+Money transfers,International money transfer,113,Money Transfers and Payment Services,International money transfer,Primary,"Sub-product identifies a transfer, digital wallet, money order, or payment instrument.",No
+Mortgage,Conventional adjustable mortgage (ARM),1881,Mortgages,Conventional adjustable mortgage (ARM),Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Conventional fixed mortgage,4888,Mortgages,Conventional fixed mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Conventional home mortgage,5150,Mortgages,Conventional home mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,FHA mortgage,2215,Mortgages,FHA mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Home equity loan or line of credit,1241,Mortgages,Home equity loan or line of credit,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Home equity loan or line of credit (HELOC),695,Mortgages,Home equity loan or line of credit (HELOC),Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Manufactured home loan,3,Mortgages,Manufactured home loan,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Other mortgage,8440,Mortgages,Other mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Other type of mortgage,929,Mortgages,Other type of mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Reverse mortgage,40,Mortgages,Reverse mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,Second mortgage,77,Mortgages,Second mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,USDA mortgage,4,Mortgages,USDA mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Mortgage,VA mortgage,367,Mortgages,VA mortgage,Primary,CFPB product identifies a mortgage or home-equity lending product.,No
+Other financial service,Check cashing,30,Other Money Services,Check cashing,Secondary,CFPB identifies a related financial service outside the primary project categories.,No
+Other financial service,Debt settlement,4,Other Money Services,Debt settlement,Secondary,CFPB identifies a related financial service outside the primary project categories.,No
+Other financial service,Foreign currency exchange,9,Other Money Services,Foreign currency exchange,Secondary,CFPB identifies a related financial service outside the primary project categories.,No
+Other financial service,Money order,4,Other Money Services,Money order,Secondary,CFPB identifies a related financial service outside the primary project categories.,No
+Other financial service,Refund anticipation check,2,Other Money Services,Refund anticipation check,Secondary,CFPB identifies a related financial service outside the primary project categories.,No
+Other financial service,Traveler’s/Cashier’s checks,11,Other Money Services,Traveler’s/Cashier’s checks,Secondary,CFPB identifies a related financial service outside the primary project categories.,No
+Payday loan,,6,Other Consumer Credit Products,Unspecified payday loan product,Secondary,"Original product identifies a payday loan, but the sub-product is missing.",No
+"Payday loan, title loan, or personal loan",Installment loan,64,Other Consumer Credit Products,Installment loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, or personal loan",Pawn loan,1,Other Consumer Credit Products,Pawn loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, or personal loan",Payday loan,13,Other Consumer Credit Products,Payday loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, or personal loan",Personal line of credit,128,Other Consumer Credit Products,Personal line of credit,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, or personal loan",Title loan,29,Other Consumer Credit Products,Title loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Earned wage access,2,Other Consumer Credit Products,Earned wage access,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Installment loan,40,Other Consumer Credit Products,Installment loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Other advances of future income,8,Other Consumer Credit Products,Other advances of future income,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Pawn loan,2,Other Consumer Credit Products,Pawn loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Payday loan,4,Other Consumer Credit Products,Payday loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Personal line of credit,44,Other Consumer Credit Products,Personal line of credit,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Tax refund anticipation loan or check,1,Other Consumer Credit Products,Tax refund anticipation loan or check,Secondary,Non-auto consumer credit product retained as secondary context.,No
+"Payday loan, title loan, personal loan, or advance loan",Title loan,11,Other Consumer Credit Products,Title loan,Secondary,Non-auto consumer credit product retained as secondary context.,No
+Prepaid card,Electronic Benefit Transfer / EBT card,1,Prepaid Cards,Electronic Benefit Transfer / EBT card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,General purpose card,16,Prepaid Cards,General purpose card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,General-purpose prepaid card,29,Prepaid Cards,General-purpose prepaid card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Gift card,13,Prepaid Cards,Gift card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Gift or merchant card,4,Prepaid Cards,Gift or merchant card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Government benefit card,12,Prepaid Cards,Government benefit card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Government benefit payment card,4,Prepaid Cards,Government benefit payment card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,ID prepaid card,2,Prepaid Cards,ID prepaid card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Other special purpose card,5,Prepaid Cards,Other special purpose card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Payroll card,5,Prepaid Cards,Payroll card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Prepaid card,Student prepaid card,6,Prepaid Cards,Student prepaid card,Secondary,CFPB product identifies a prepaid or stored-value card.,No
+Student loan,Federal student loan servicing,30,Student Loans,Federal student loan servicing,Secondary,CFPB product identifies a student loan or servicing product.,No
+Student loan,Non-federal student loan,787,Student Loans,Non-federal student loan,Secondary,CFPB product identifies a student loan or servicing product.,No
+Student loan,Private student loan,73,Student Loans,Private student loan,Secondary,CFPB product identifies a student loan or servicing product.,No
+Vehicle loan or lease,Lease,615,Auto Loans and Leases,Vehicle Lease,Primary,CFPB product explicitly identifies a vehicle loan or lease.,No
+Vehicle loan or lease,Loan,2159,Auto Loans and Leases,Vehicle Loan,Primary,CFPB product explicitly identifies a vehicle loan or lease.,No
